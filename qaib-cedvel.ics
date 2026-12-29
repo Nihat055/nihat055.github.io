@@ -531,22 +531,4 @@ DESCRIPTION:Turizmdə marketinq və marketinq araşdırmaları imtahanın
  a 1 gün qaldı
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:qaib-imtahan-6@qaib
-DTSTAMP:20261224T084000Z
-DTSTART:20261229T100000
-DTEND:20261229T120000
-SUMMARY:İmtahan — Sosial tədqiqata giriş
-LOCATION:311
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:Sosial tədqiqata giriş imtahanına 2 gün qaldı
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Sosial tədqiqata giriş imtahanına 1 gün qaldı
-END:VALARM
-END:VEVENT
 END:VCALENDAR
