@@ -493,24 +493,4 @@ ACTION:DISPLAY
 DESCRIPTION:Makroiqtisadiyyat imtahanına 1 gün qaldı
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:qaib-imtahan-4@qaib
-DTSTAMP:20261224T084000Z
-DTSTART:20270102T100000
-DTEND:20270102T120000
-SUMMARY:İmtahan — Turizmdə marketinq və marketinq araşdırmaları
-LOCATION:319
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:Turizmdə marketinq və marketinq araşdırmaları imtahanın
- a 2 gün qaldı
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Turizmdə marketinq və marketinq araşdırmaları imtahanın
- a 1 gün qaldı
-END:VALARM
-END:VEVENT
 END:VCALENDAR
